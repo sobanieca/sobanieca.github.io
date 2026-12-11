@@ -75,6 +75,33 @@ const PROJECTS = [
     article: articleBySlug('imp').url,
     icon: `<rect width="7" height="7" x="14" y="3" rx="1"/><path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"/>`,
   },
+  {
+    name: 'imp-aly',
+    tagline: 'Self-hosted analytics for imp apps',
+    description:
+      'A small analytics server you run on your own VPS. One binary with no database: it checks the records of imp apps against their build, stores them in plain column files and keeps as much history as the disk allows. Comes with a console you can install on your phone.',
+    website: 'https://aly.imp-ui.com',
+    github: 'https://github.com/sobanieca/imp-aly',
+    icon: `<path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>`,
+  },
+  {
+    name: 'mock-sso',
+    tagline: 'A fake identity provider for development',
+    description:
+      'A SAML 2.0 and OpenID Connect identity provider in one binary. Point your app at it and pick who signs in: any email, name and attributes, no passwords or client registration. In agent mode your coding agent picks the user, the error or the response with commands.',
+    website: 'https://adam.sobaniec.com/mock-sso/',
+    github: 'https://github.com/sobanieca/mock-sso',
+    icon: `<path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/>`,
+  },
+  {
+    name: 'mock-email',
+    tagline: 'A local SMTP server for testing emails',
+    description:
+      'Catches the emails your app sends and shows them on a web page, without ever sending one on. Keeps the last 100 messages as plain .eml files, takes emails over HTTP for apps that cannot speak SMTP, and lets your coding agent read them from the command line.',
+    website: 'https://adam.sobaniec.com/mock-email/',
+    github: 'https://github.com/sobanieca/mock-email',
+    icon: `<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>`,
+  },
 ]
 
 const githubIcon = `<svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>`
